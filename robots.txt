@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://pedrosilva2564.github.io/viva-sua-profissao/sitemap.xml
